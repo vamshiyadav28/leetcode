@@ -13,10 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vamshiyadav28/leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
@@ -35,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0283-move-zeroes) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
