@@ -1,7 +1,7 @@
 class Solution {
 public:
     int distinctPrimeFactors(vector<int>& nums) {
-        map<int, int> mp;
+        unordered_map<int, int> mp;
         for (int i : nums) {
 
             int k = 2;
