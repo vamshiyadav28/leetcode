@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vamshiyadav28/leetcode/tree/master/0001-two-sum) |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0283-move-zeroes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/vamshiyadav28/leetcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/vamshiyadav28/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/vamshiyadav28/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -80,13 +83,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Prime Number Sieve
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
