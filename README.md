@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/vamshiyadav28/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/vamshiyadav28/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/vamshiyadav28/leetcode/tree/master/2413-smallest-even-multiple) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
