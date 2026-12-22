@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0283-move-zeroes) |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/vamshiyadav28/leetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vamshiyadav28/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/vamshiyadav28/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Math
 |  |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
 ## Two Pointers
 |  |
 | ------- |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
 ## Linked List
 |  |
 | ------- |
@@ -116,4 +120,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vamshiyadav28/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
+## Bucket Sort
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
+## Counting
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/vamshiyadav28/leetcode/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
