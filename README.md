@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vamshiyadav28/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/vamshiyadav28/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vamshiyadav28/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vamshiyadav28/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/vamshiyadav28/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0283-move-zeroes) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/vamshiyadav28/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/vamshiyadav28/leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/vamshiyadav28/leetcode/tree/master/0050-powx-n) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vamshiyadav28/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/vamshiyadav28/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/vamshiyadav28/leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/vamshiyadav28/leetcode/tree/master/0263-ugly-number) |
@@ -142,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vamshiyadav28/leetcode/tree/master/0053-maximum-subarray) |
+## Stack
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vamshiyadav28/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
